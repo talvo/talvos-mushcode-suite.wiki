@@ -5,14 +5,16 @@ Installing Talvo's MUSHcode Suite is very simple.
 First, you need to make a new wizard character. This character will own everything in the Suite. ALWAYS use this character to make changes to the Suite. NEVER use this character for anything else.
 
   1. Login as God (#1), and run the following commands:
-    1. @pcreate CoreWiz=coolpassword
-    1. @set \*CoreWiz=WIZARD
-    1. @power \*\CoreWiz=NO\_PAY
-  1. Logout of God and connect to your newly-made CoreWiz. DO NOT INSTALL THE CODE AS GOD.
+
+        @pcreate CoreWiz=coolpassword
+        @set *CoreWiz=WIZARD
+        @power *\CoreWiz=NO_PAY
+
+  1. Logout of God and connect to your newly-made CoreWiz. **DO NOT INSTALL THE CODE AS GOD.**
     1. Download the [Core](https://github.com/talvo/talvos-mushcode-suite/blob/master/suite-core) and install by copying and pasting into your MUSH. This is the code which powers the Suite.
-    1. Download and install (by copy/pasting to your MUSH) any of the [Modules](#Modules) you want to use. They're all optional - you can pick the ones you want and skip the rest.
+    1. Download and install (by copy/pasting to your MUSH) any of the [Modules](https://github.com/talvo/talvos-mushcode-suite/wiki/Installation#modules) you want to use. They're all optional - you can pick the ones you want and skip the rest.
       * Note that some modules may tell you to run an additional command as God to complete the installation.
-  1. @shutdown/reboot
+  1. `@shutdown/reboot`
   1. That's it - the core is now installed and should be working. Check the helpfiles for the modules you've installed to see how to customize them for your game.
 
 
