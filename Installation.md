@@ -1,0 +1,83 @@
+# Downloading/Installing Talvo's MUSHcode Suite #
+
+Installing Talvo's MUSHcode Suite is very simple.
+
+First, you need to make a new wizard character. This character will own everything in the Suite. ALWAYS use this character to make changes to the Suite. NEVER use this character for anything else.
+
+  1. Login as God (#1), and run the following commands:
+    1. @pcreate CoreWiz=coolpassword
+    1. @set `*`CoreWiz=WIZARD
+    1. @power `*`CoreWiz=NO\_PAY
+  1. Logout of God and connect to your newly-made CoreWiz. DO NOT INSTALL THE CODE AS GOD.
+    1. Download the [Core](http://talvos-mushcode-suite.googlecode.com/svn/trunk/suite-core) and install by copying and pasting into your MUSH. This is the code which powers the Suite.
+    1. Download and install (by copy/pasting to your MUSH) any of the [Modules](#Modules.md) you want to use. They're all optional - you can pick the ones you want and skip the rest.
+      * Note that some modules may tell you to run an additional command as God to complete the installation.
+  1. @shutdown/reboot
+  1. That's it - the core is now installed and should be working. Check the helpfiles for the modules you've installed to see how to customize them for your game.
+
+
+---
+
+# Modules #
+When you've installed the Core, you can download any of the modules you want, and skip the ones you don't. Modules currently available are:
+
+
+## The Core ##
+The core, which runs the MUSHcode Suite. Install first.
+  * [Code](http://talvos-mushcode-suite.googlecode.com/svn/trunk/suite-core)
+  * [Helpfiles](http://talvos-mushcode-suite.googlecode.com/svn/trunk/suite-core.hlp)
+
+## Basic Globals ##
+A set of standard softcoded global commands: customizable +who, +3who, +where, OOC speech cmd, +display (for viewing public attrs on players), +newbies and +oldbies, count (checks for mismatched brackets in code), +admins/+staff, +finger, +selfboot, +poll.
+  * [Code](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/basic-globals/basic-globals)
+  * [Helpfiles](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/basic-globals/basic-globals.hlp)
+
+## Com / Chat System ##
+A softcoded chat system with similar features (but a slightly different look-and-feel) to the built-in @chat system.
+  * [Code](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/com/com)
+  * [Helpfiles](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/com/com.hlp)
+
+## +Inspect / Views ##
+System for adding extra details onto a room or other object without cluttering the desc. Details can be hidden, for "quest" items and suchlike.
+  * [Code](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/inspect/inspect)
+  * [Helpfiles](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/inspect/inspect.hlp)
+
+## LWatch ##
+Lets players see when their friends connect and disconnect.
+  * [Code](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/lwatch/lwatch)
+  * [Helpfiles](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/lwatch/lwatch.hlp)
+
+## Alts (Alternate Characters) ##
+System for tracking and managing alternative characters (alts).
+  * [Code](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/alts/alts)
+  * [Helpfiles](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/alts/alts.hlp)
+
+## Wardrobe / DescChanger ##
+_Requires MySQL_. Lets players keep several different descriptions for their characters, and switch between them easily.
+  * [Code](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/wardrobe/wardrobe)
+  * [Helpfiles](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/wardrobe/wardrobe.hlp)
+
+## +Top ##
+Shows player activity for the current month, and since the system was installed.
+  * [Code](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/top/top)
+  * [Helpfiles](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/top/top.hlp)
+
+## Money / Resources / Economy ##
+Coded Economy system which can handle multiple denominations and currencies of money, and an unlimited number of non-monetary resources.
+  * [Code](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/econ/econ)
+  * [Helpfiles](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/econ/econ.hlp)
+
+## Languages ##
+Players can learn multiple IC languages, speak them at different fluencies, etc. Allows for partial recognition of sentences based on speaker and listener fluency. Also allows for writing (in descs, etc) in languages.
+  * [Code](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/language/language)
+  * [Helpfiles](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/language/language.hlp)
+
+## +Help/News/Etc ##
+A system that allows you to easily set up softcoded help commands which can be searched (for +help, +ahelp, etc). Can also be used for 'news' or 'theme' type commands.
+  * [Code](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/help/help)
+  * [Helpfiles](http://talvos-mushcode-suite.googlecode.com/svn/trunk/modules/help/help.hlp)
+
+
+---
+
+This code is fully supported - if you have any problems, please email me. If you find a bug, or would like to suggest a new feature, please open an Issue Ticket here on the Google Code site.
