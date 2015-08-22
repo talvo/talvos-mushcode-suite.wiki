@@ -8,7 +8,7 @@ First, you need to make a new wizard character. This character will own everythi
 
         @pcreate CoreWiz=coolpassword
         @set *CoreWiz=WIZARD
-        @power *\CoreWiz=NO_PAY
+        @power *CoreWiz=NO_PAY
 
   1. Logout of God and connect to your newly-made CoreWiz. **DO NOT INSTALL THE CODE AS GOD.**
     1. Download the [Core](https://github.com/talvo/talvos-mushcode-suite/blob/master/suite-core) and install by copying and pasting into your MUSH. This is the code which powers the Suite.
