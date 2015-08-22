@@ -82,4 +82,4 @@ A system that allows you to easily set up softcoded help commands which can be s
 
 ---
 
-This code is fully supported - if you have any problems, please email me. If you find a bug, or would like to suggest a new feature, please open an Issue here on the Github site.
+This code is fully supported - if you have any problems, please email me. If you find a bug, or would like to suggest a new feature, please [open an Issue here](https://github.com/talvo/talvos-mushcode-suite/issues) on the Github site.
